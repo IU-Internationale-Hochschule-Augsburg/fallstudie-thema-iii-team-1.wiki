@@ -13,3 +13,8 @@ Aktuell keine Komponententests - nur Integrationstest. Systemtest zum Ende des P
 - Code ist in Github hochgeladen
 
 
+### Vorlage für Checklist in Issues:
+
+
+
+
