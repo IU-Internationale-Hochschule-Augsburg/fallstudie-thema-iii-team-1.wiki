@@ -14,9 +14,9 @@ Aktuell keine Komponententests - nur Integrationstest. Systemtest zum Ende des P
 
 
 ### Vorlage für Checklist in Issues:
-- [x] 
-- [ ] 
-- [ ]
+- [x] test 
+- [ ] test1
+- [ ] dfdsa
 
 
 
