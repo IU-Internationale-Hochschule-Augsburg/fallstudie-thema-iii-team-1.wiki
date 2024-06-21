@@ -8,7 +8,7 @@ Aktuell keine Komponententests - nur Integrationstest. Systemtest zum Ende des P
 - Für Frontend ist Funktionsweise in Ordnung -> Issue wird auf **[Closed]** gesetzt
 
 ### Richtlinien für Abnahme:
-- Betroffene Issue ist im Code angegeben
+- Betroffene Issue ist im Code angegeben (#_XX_)
 - Kommentar erklärt Funktion
 - Code ist in Github hochgeladen
 
