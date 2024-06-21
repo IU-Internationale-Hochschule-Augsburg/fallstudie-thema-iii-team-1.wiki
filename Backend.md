@@ -5,7 +5,7 @@ Aktuell keine Komponententests - nur Integrationstest. Systemtest zum Ende des P
 ### Abnahmeschritte:
 - Ersteller hat Code mit richtiger und einer falschen Eingabe getestet -> Code in persönlichem Ordner
 - Zweites Teammitglied konnte Code bei sich ausführen -> Code wird in Ordner Backend/Aktuell verschoben & Issue auf Status **[Done]** gesetzt
-- Für Frontend ist Funktionsweise in Ordnung -> Issue wird geschlossen
+- Für Frontend ist Funktionsweise in Ordnung -> Issue wird auf **[Closed]** gesetzt
 
 ### Richtlinien für Abnahme:
 - Betroffene Issue ist im Code angegeben
