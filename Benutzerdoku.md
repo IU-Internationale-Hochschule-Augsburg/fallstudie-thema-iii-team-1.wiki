@@ -38,17 +38,17 @@
 ## Datei-Struktur
 
 ### View
-> Startseite.php -> Nimmt Buchungen entgegen und zeigt Buchungen zu den Tischen an
-> Reservations.php -> Zeigt alle Buchungen, man kann suchen und editieren
-> LoginScreen.php -> Login Seite
-> Calendar.php -> Zeigt Buchungen nach Tag an
+1. Startseite.php -> Nimmt Buchungen entgegen und zeigt Buchungen zu den Tischen an
+2. Reservations.php -> Zeigt alle Buchungen, man kann suchen und editieren
+3. LoginScreen.php -> Login Seite
+4. Calendar.php -> Zeigt Buchungen nach Tag an
 
 ### Controller
-newtest.php -> Nimmt XML HTTP Requests entgegen und führt entsprechende Methoden aus
+1. newtest.php -> Nimmt XML HTTP Requests entgegen und führt entsprechende Methoden aus
 
 ### Model
-methoden.php -> Datenbank-Abfragen (Buchungen / Tische)
-loginMethode.php -> Login Methoden
+1. methoden.php -> Datenbank-Abfragen (Buchungen / Tische)
+2. loginMethode.php -> Login Methoden
 
 
 
