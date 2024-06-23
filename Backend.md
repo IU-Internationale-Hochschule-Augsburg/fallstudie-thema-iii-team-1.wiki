@@ -1,6 +1,6 @@
 ## Definition of Done
 
-Aktuell keine Komponententests - nur Integrationstest. Systemtest zum Ende des Projekts./
+Aktuell keine Komponententests - nur Integrationstest. Systemtest zum Ende des Projekts.\
 Definition of Done gilt nur für Issues mit dem Label _Softwareanforderung_ und nicht _Projektanforderung_.
 
 ### Abnahmeschritte:
