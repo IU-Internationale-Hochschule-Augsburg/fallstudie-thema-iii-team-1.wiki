@@ -16,8 +16,8 @@ Definition of Done gilt nur für Issues mit dem Label _Softwareanforderung_ und 
 
 ### Vorlage für Checklist in Issues:
 
-`- [x] test` 
-`- [ ] test1` 
-`- [ ] dfdsa` 
+`- [x] test`\ 
+`- [ ] test1`\ 
+`- [ ] dfdsa`\
 
 
