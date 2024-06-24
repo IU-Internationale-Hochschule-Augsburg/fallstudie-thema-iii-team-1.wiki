@@ -17,10 +17,13 @@
 
 ### Vorlage für Checklist in Issues:
 
-`- [ ] Code auf Website und Github abgelegt`
+
+`> [!IMPORTANT]`
+`> Key information users need to know to achieve their goal.`
+`> - [ ] Code auf Website und Github abgelegt`
 \
-`- [ ] Integrationstest durch Teamkollege`
+`> - [ ] Integrationstest durch Teamkollege`
 \
-`- [ ] Abnahme durch Frontend`
+`> - [ ] Abnahme durch Frontend`
 
 
