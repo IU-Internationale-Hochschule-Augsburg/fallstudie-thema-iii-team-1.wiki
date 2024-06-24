@@ -19,7 +19,9 @@
 
 
 `> [!IMPORTANT]`
+\
 `> Key information users need to know to achieve their goal.`
+\
 `> - [ ] Code auf Website und Github abgelegt`
 \
 `> - [ ] Integrationstest durch Teamkollege`
