@@ -16,10 +16,10 @@ Definition of Done gilt nur für Issues mit dem Label _Softwareanforderung_ und 
 
 ### Vorlage für Checklist in Issues:
 
-`- [ ] test`
+`- [ ] Code auf Website und Github abgelegt`
 \
-`- [ ] test1`
+`- [ ] Integrationstest durch Teamkollege`
 \
-`- [ ] dfdsa`
+`- [ ] Abnahme durch Frontend`
 
 
