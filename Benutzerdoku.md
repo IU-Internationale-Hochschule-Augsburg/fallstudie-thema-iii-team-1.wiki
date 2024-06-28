@@ -44,7 +44,7 @@
 4. Calendar.php -> Zeigt Buchungen nach Tag an
 
 ### Controller
-1. newtest.php -> Nimmt XML HTTP Requests entgegen und führt entsprechende Methoden aus
+1. Controller.php -> Nimmt XML HTTP Requests / HTML POST Actions entgegen und führt entsprechende Methoden aus
 
 ### Model
 1. methoden.php -> Datenbank-Abfragen (Buchungen / Tische)
