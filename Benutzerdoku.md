@@ -42,12 +42,13 @@
 2. Reservations.php -> Zeigt alle Buchungen, man kann suchen und editieren
 3. LoginScreen.php -> Login Seite
 4. Calendar.php -> Zeigt Buchungen nach Tag an
+5. Settings.php -> Lässt die Öffnungszeiten anpassen
 
 ### Controller
 1. Controller.php -> Nimmt XML HTTP Requests / HTML POST Actions entgegen und führt entsprechende Methoden aus
 
 ### Model
-1. methoden.php -> Datenbank-Abfragen (Buchungen / Tische)
+1. DatenbankMethoden.php -> Datenbank-Abfragen (Buchungen / Tische)
 2. loginMethode.php -> Login Methoden
 
 
