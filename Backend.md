@@ -20,14 +20,14 @@
 ### Vorlage für Checklist in Issues:
 
 
-`> [!IMPORTANT]`
-\
-`> Issue-Checkliste:`
-\
-`> - [ ] Code auf Website und Github abgelegt`
-\
-`> - [ ] Integrationstest durch Teamkollege`
-\
-`> - [ ] Abnahme durch Frontend`
+     `> [!IMPORTANT]`
+     \
+     `> Issue-Checkliste:`
+     \
+     `> - [ ] Code auf Website und Github abgelegt`
+     \
+     `> - [ ] Integrationstest durch Teamkollege`
+     \
+     `> - [ ] Abnahme durch Frontend`
 
 
