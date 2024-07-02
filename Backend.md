@@ -13,6 +13,8 @@
 - Betroffene Issue ist im Code angegeben (_#XX_)
 - Kommentar erklärt Funktion
 - Code ist in Github hochgeladen
+- Im Issue-Board wird das Finish-Datum eingetragen
+- Checklist wird in Issue kommentiert und abgehakt
 
 
 ### Vorlage für Checklist in Issues:
