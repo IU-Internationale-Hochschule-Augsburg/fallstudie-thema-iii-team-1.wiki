@@ -17,7 +17,7 @@
 - Checklist wird ins Issue kommentiert und abgehakt
 
 
-### Vorlage für Checklist in Issues:
+#### Vorlage für Checklist in Issues:
 
 
      > [!IMPORTANT]
