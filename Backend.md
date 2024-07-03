@@ -15,7 +15,7 @@
 - Code ist in Github hochgeladen
 - Im Issue-Board wird das Finish-Datum eingetragen
 - Checklist wird ins Issue kommentiert und abgehakt
-- Sicherheitsrelevante Prüfungen (z.B. SQL-Injections, XSS) sind durchgeführt und dokumentiert
+- Sicherheitsrelevante Prüfungen (z.B. SQL-Injection, Cross-Site-Scripting) sind durchgeführt / umgesetzt
 
 
 #### Vorlage für Checklist in Issues:
