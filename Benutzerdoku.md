@@ -25,11 +25,17 @@
 
 ## Funktionen
 
-- Login-Funktion
-- Buchungen erstellen / suchen / bearbeiten / löschen
-- Zeiten anzeigen, an denen die Tische belegt sind / Kalenderfunktion
-- Alle Buchungen anzeigen
+* Anmeldung und Registrierung: Benutzer müssen sich authentifizieren, um auf die Funktionen des Systems zugreifen zu können. 
 
+* Startseite: Bietet ein Reservierungsformular sowie eine Übersicht über die verfügbaren Tische und deren aktuelle Reservierungen. 
+
+* Navigationsleiste: Man kann zu einem Kalender Navigieren zu einer Reservation Übersicht und zu den Einstellungen
+
+* Kalender: in dem Kalender kann zum einen zwischen Jahr und Monaten gewechselt werden, wenn man auf ein Datum Drauf klickt öffnet sich ein Info Feld in welchem geordnet nach dem Tag und Tischen die Reservierungen für den ausgewählten Tisch auftauchen
+
+* Reservierungsverwaltung: Erlaubt das Suchen, Anzeigen, Bearbeiten und Löschen von Reservierungen. 
+
+* Einstellungen: Zeigt die Öffnungszeiten des Restaurants an und passt das Reservierungsformular entsprechend an.
 
 ## Admin-Zugriff
 !andere Datei einfügen
