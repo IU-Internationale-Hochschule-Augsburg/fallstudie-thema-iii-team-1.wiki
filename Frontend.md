@@ -39,5 +39,42 @@ Die Definition of Done (DoD) beschreibt die Kriterien, die erfüllt sein müssen
 * Sicherheitsüberprüfungen wurden durchgeführt und alle Sicherheitslücken oder potenziellen Risiken wurden behoben.
 * Zugriffskontrollen und Datenschutzrichtlinien werden eingehalten.
 
+## Doku
 
+**1. Einleitung**
+Diese Entwicklerdokumentation richtet sich speziell an Entwickler, die am Frontend des Restaurant Reservierungssystems arbeiten möchten. Das Frontend ist verantwortlich für die Benutzeroberfläche der Anwendung, einschließlich der visuellen Darstellung und Interaktion mit den Benutzern.
 
+**2. Voraussetzungen**
+Um am Frontend des Restaurant Reservierungssystems zu arbeiten, müssen folgende Voraussetzungen erfüllt sein:
+
+* Ein funktionierender Computer mit einem beliebigen Betriebssystem.
+* Zugang zum Webbrowser zur Anmeldung bei Infinity Free (https://www.infinityfree.com/) mit den bereitgestellten Login-Daten.
+* Grundlegende Kenntnisse in HTML, CSS und JavaScript.
+
+**3. Architektur und Aufgabenbereiche des Frontends**
+Das Frontend des Restaurant Reservierungssystems umfasst folgende Aufgabenbereiche:
+
+* Benutzeroberfläche: Entwurf und Implementierung der grafischen Benutzeroberfläche.
+* Interaktive Elemente: Erstellung von Formularen, Navigationselementen und Tabellen zur Anzeige von Reservierungen und Tischen.
+* Integration mit Backend: Kommunikation mit dem Backend, um Daten aus der Datenbank abzurufen und anzuzeigen.
+**Funktionale Aspekte:**
+* Login und Registrierung: Gestaltung der Anmeldeseite und Implementierung der Authentifizierungsfunktionen.
+* Startseite: Darstellung des Reservierungsformulars und der Übersicht über verfügbare Tische und deren Reservierungen.
+* Kalender und Navigation: Implementierung eines interaktiven Kalenders zur Auswahl von Datum und Anzeige von Reservierungen.
+* Reservierungsverwaltung: Design und Funktionalität zur Suche, Anzeige, Bearbeitung und Löschung von Reservierungen.
+* Einstellungen: Integration der Anzeige der Öffnungszeiten des Restaurants und Anpassung des Reservierungsformulars entsprechend.
+
+**4. Verwendete Technologien im Frontend**
+Für die Entwicklung des Frontends des Restaurant Reservierungssystems werden folgende Technologien verwendet:
+
+* HTML/CSS: Grundlage für die Struktur und das Styling der Webseiten.
+* JavaScript: Für die Implementierung von interaktiven Funktionen und der Logik im Frontend.
+
+**5. Code-Dokumentation**
+Der Frontend-Code ist an wichtigen Stellen ausführlich kommentiert, um die Lesbarkeit und Wartbarkeit zu verbessern. Die Kommentare erklären komplexe Funktionalitäten, Designentscheidungen und Interaktionen mit dem Backend.
+
+**6. Testanleitung (fehlt noch)**
+Eine detaillierte Anleitung zum Testen des Frontends wird bereitgestellt. Sie umfasst die Einrichtung einer Testumgebung, die Nutzung von Mock-Daten und die Durchführung von Tests zur Gewährleistung der Funktionalität und Benutzerfreundlichkeit.
+
+**7. Wartung und Beitrag (fehlt noch)**
+Informationen zur Wartung des Frontends, zur Versionskontrolle sowie zur Beitragserstellung und -verwaltung für Entwickler werden noch hinzugefügt.
