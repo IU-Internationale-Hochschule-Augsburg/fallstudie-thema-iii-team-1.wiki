@@ -49,6 +49,7 @@
 3. LoginScreen.php -> Login Seite
 4. Calendar.php -> Zeigt Buchungen nach Tag an
 5. Settings.php -> Lässt die Öffnungszeiten anpassen
+6. mitarbeiterAnlegen.php -> Erstellen neuer Logins in der Datenbank
 
 ### Controller
 1. Controller.php -> Nimmt XML HTTP Requests / HTML POST Actions entgegen und führt entsprechende Methoden aus
