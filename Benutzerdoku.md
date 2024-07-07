@@ -54,7 +54,6 @@ Login für control panel, falls benötigt:
 username: if0_36656054
 passwort: VnqZ61Gep0W8U
 
-&nbsp;
 
 ### Datenbank
 
