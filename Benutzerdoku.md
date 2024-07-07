@@ -7,7 +7,7 @@
 - Website-URL
 - Login-Daten (aktuell nicht erforderlich)
 
-
+&nbsp;
 ## Technologieentscheidungen
 
 - Aufgrund geringer technologischer Erfahrung wurde eine Website-Umgebung gewählt
@@ -15,14 +15,14 @@
 - PHP als serverseitige Programmiersprache wurde aufgrund des großen Verbreitungsgrads und der damit vorhandenen Dokumentation / Hilfe gewählt
 - Für dynamische Seitenaktualisierung wurde zusätzlich JavaScript mit XML/AJAX genutzt
 
-
+&nbsp;
 ## Beschreibung Programmaufbau
 
 - Das Projekt ist in einem gehosteten Webserver umgesetzt und kann über die entsprechenden Unterordner/Dateilinks bedient werden
 - Zusätzlich wird eine gehostete Datenbank genutzt, über die mittels PHP MySQL Anfragen zugegriffen wird
 - Das Programm ist ein Restaurantreservierungssystem, das von Restaurantmitarbeitern genutzt werden soll, um Tischreservierungen zu verwalten
 
-
+&nbsp;
 ## Funktionen
 
 * Anmeldung und Registrierung: Benutzer müssen sich authentifizieren, um auf die Funktionen des Systems zugreifen zu können. 
@@ -37,6 +37,7 @@
 
 * Einstellungen: Zeigt die Öffnungszeiten des Restaurants an und passt das Reservierungsformular entsprechend an.
 
+&nbsp;
 ## Admin-Zugriff
 
 ### Website
@@ -54,7 +55,7 @@ Login für control panel, falls benötigt:
 username: if0_36656054
 passwort: VnqZ61Gep0W8U
 
-
+&nbsp;
 ### Datenbank
 
 _(gehostet bei https://www.freesqldatabase.com/)_
@@ -66,7 +67,7 @@ _(gehostet bei https://www.freesqldatabase.com/)_
 Verbindung ist stabiler mit Client-Zugriff über MySQL Workbench https://dev.mysql.com/downloads/workbench/
 
 
-
+&nbsp;
 ## Datei-Struktur
 
 ### View
