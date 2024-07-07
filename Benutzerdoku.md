@@ -67,6 +67,7 @@ _(gehostet bei https://www.freesqldatabase.com/)_
 Verbindung ist stabiler mit Client-Zugriff über MySQL Workbench https://dev.mysql.com/downloads/workbench/
 
 
+
 ## Datei-Struktur
 
 ### View
