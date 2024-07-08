@@ -5,7 +5,7 @@
 - Internetfähiges Gerät
 - Gängiger Browser mit HTML/CSS-Support (Chrome, Edge, etc)
 - Website-URL
-- Login-Daten (aktuell nicht erforderlich)
+- Login-Daten
 
 &nbsp;
 ## Technologieentscheidungen
