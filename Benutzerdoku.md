@@ -79,12 +79,15 @@ Verbindung ist stabiler mit Client-Zugriff über MySQL Workbench https://dev.mys
 6. mitarbeiterAnlegen.php -> Erstellen neuer Logins in der Datenbank
 
 ### Controller
-1. Controller.php -> Nimmt XML HTTP Requests / HTML POST Actions entgegen und führt entsprechende Methoden aus
+1. Controller.php -> Nimmt XML HTTP Requests / HTML POST&GET Actions entgegen und führt entsprechende Methoden aus
 
 ### Model
 1. DatenbankMethoden.php -> Datenbank-Abfragen (Buchungen / Tische)
 2. loginMethode.php -> Login Methoden
 
-
+&nbsp;
+### Zusätzliche Dateien
+1. phpini.php -> Session-Konfiguration
+2. config.php -> Auslagerungsdatei Server-Daten
 
 
