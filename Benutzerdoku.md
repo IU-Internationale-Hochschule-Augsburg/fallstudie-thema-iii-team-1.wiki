@@ -85,7 +85,6 @@ Verbindung ist stabiler mit Client-Zugriff über MySQL Workbench https://dev.mys
 1. DatenbankMethoden.php -> Datenbank-Abfragen (Buchungen / Tische)
 2. loginMethode.php -> Login Methoden
 
-&nbsp;
 ### Zusätzliche Dateien
 1. phpini.php -> Session-Konfiguration
 2. config.php -> Auslagerungsdatei Server-Daten
