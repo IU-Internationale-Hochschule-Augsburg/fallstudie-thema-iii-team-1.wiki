@@ -22,6 +22,7 @@
 - Zusätzlich wird eine gehostete Datenbank genutzt, über die mittels PHP MySQL Anfragen zugegriffen wird
 - Das Programm ist ein Restaurantreservierungssystem, das von Restaurantmitarbeitern genutzt werden soll, um Tischreservierungen zu verwalten
 
+![ERM](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/blob/main/ERM.png)
 &nbsp;
 ## Funktionen
 
