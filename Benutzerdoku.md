@@ -21,10 +21,15 @@
 - Das Projekt ist in einem gehosteten Webserver umgesetzt und kann über die entsprechenden Unterordner/Dateilinks bedient werden
 - Zusätzlich wird eine gehostete Datenbank genutzt, über die mittels PHP MySQL Anfragen zugegriffen wird
 - Das Programm ist ein Restaurantreservierungssystem, das von Restaurantmitarbeitern genutzt werden soll, um Tischreservierungen zu verwalten
+
 &nbsp;
+
 ![ERM](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/blob/main/ERM.png)
+
 &nbsp;
+
 &nbsp;
+
 ## Funktionen
 
 * Anmeldung und Registrierung: Benutzer müssen sich authentifizieren, um auf die Funktionen des Systems zugreifen zu können. 
