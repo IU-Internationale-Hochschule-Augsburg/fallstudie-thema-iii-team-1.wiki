@@ -24,9 +24,8 @@
 
 &nbsp;
 
-![ERM](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/blob/main/ERM.png)
-
-&nbsp;
+### Entity-Relationship-Modell
+![Entity-Relationship-Modell](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/blob/main/ERM.png)
 
 &nbsp;
 
