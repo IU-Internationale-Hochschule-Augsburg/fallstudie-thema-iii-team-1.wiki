@@ -21,10 +21,41 @@
 - Das Projekt ist in einem gehosteten Webserver umgesetzt und kann über die entsprechenden Unterordner/Dateilinks bedient werden
 - Zusätzlich wird eine gehostete Datenbank genutzt, über die mittels PHP MySQL Anfragen zugegriffen wird
 - Das Programm ist ein Restaurantreservierungssystem, das von Restaurantmitarbeitern genutzt werden soll, um Tischreservierungen zu verwalten
+
 &nbsp;
+
 ### Entity-Relationship-Modell
 &nbsp;
 ![Entity-Relationship-Modell](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/blob/main/ERM.png)
+
+&nbsp;
+
+### Architekturbild
+
+![Architekturbild](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/blob/main/MVC.jpg)
+
+&nbsp;
+
+## Datei-Struktur
+
+### View
+1. Startseite.php -> Nimmt Buchungen entgegen und zeigt Buchungen zu den Tischen an
+2. Reservations.php -> Zeigt alle Buchungen, man kann suchen und editieren
+3. LoginScreen.php -> Login Seite
+4. Calendar.php -> Zeigt Buchungen nach Tag an
+5. Settings.php -> Lässt die Öffnungszeiten anpassen
+6. mitarbeiterAnlegen.php -> Erstellen neuer Logins in der Datenbank
+
+### Controller
+1. Controller.php -> Nimmt XML HTTP Requests / HTML POST&GET Actions entgegen und führt entsprechende Methoden aus
+
+### Model
+1. DatenbankMethoden.php -> Datenbank-Abfragen (Buchungen / Tische)
+2. loginMethode.php -> Login Methoden
+
+### Zusätzliche Dateien
+1. phpini.php -> Session-Konfiguration
+2. config.php -> Auslagerungsdatei Server-Daten
 
 &nbsp;
 
@@ -43,6 +74,7 @@
 * Einstellungen: Zeigt die Öffnungszeiten des Restaurants an und passt das Reservierungsformular entsprechend an.
 
 &nbsp;
+
 ## Admin-Zugriff
 
 ### Website
@@ -72,26 +104,5 @@ _(gehostet bei https://www.freesqldatabase.com/)_
 Verbindung ist stabiler mit Client-Zugriff über MySQL Workbench https://dev.mysql.com/downloads/workbench/
 
 
-&nbsp;
-## Datei-Struktur
-
-### View
-1. Startseite.php -> Nimmt Buchungen entgegen und zeigt Buchungen zu den Tischen an
-2. Reservations.php -> Zeigt alle Buchungen, man kann suchen und editieren
-3. LoginScreen.php -> Login Seite
-4. Calendar.php -> Zeigt Buchungen nach Tag an
-5. Settings.php -> Lässt die Öffnungszeiten anpassen
-6. mitarbeiterAnlegen.php -> Erstellen neuer Logins in der Datenbank
-
-### Controller
-1. Controller.php -> Nimmt XML HTTP Requests / HTML POST&GET Actions entgegen und führt entsprechende Methoden aus
-
-### Model
-1. DatenbankMethoden.php -> Datenbank-Abfragen (Buchungen / Tische)
-2. loginMethode.php -> Login Methoden
-
-### Zusätzliche Dateien
-1. phpini.php -> Session-Konfiguration
-2. config.php -> Auslagerungsdatei Server-Daten
 
 
