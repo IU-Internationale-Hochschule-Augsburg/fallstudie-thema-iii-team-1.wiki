@@ -86,7 +86,7 @@ Für die Entwicklung des Frontends des Restaurant Reservierungssystems werden fo
 **5. Code-Dokumentation**
 Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wartbarkeit zu verbessern.
 
-### 6. Testanleitung
+#### 6. Testanleitung
 
 Für eine reibungslose Interaktion mit dem Restaurant Reservierungssystem sind die Qualität und die Stabilität der Software entscheidend. Deshalb wurde eine angemessene Teststrategie entwickelt. Im Folgenden beschreibt die Testanleitung die Methoden und Vorgehensweisen, für die Prüfung des Reservierungssystems.
 
@@ -99,7 +99,7 @@ Für realistische Bedingungen werden folgende Testdaten erstellt:
 
 #### 6.2 Durchführung der Tests
 
-##### 6.2.1 Funktionale Tests
+#### 6.2.1 Funktionale Tests
 
 Um die grundlegenden Funktionen der Anwendung zu gewährleisten, werden folgende Tests durchgeführt:
 
@@ -129,7 +129,7 @@ Um die grundlegenden Funktionen der Anwendung zu gewährleisten, werden folgende
 - **Testfall 1**: Navigieren zu verschiedenen Tagen und Anzeigen der entsprechenden Reservierungen.
   - **Erwartetes Ergebnis**: Reservierungen für die ausgewählten Tage werden korrekt angezeigt.
 
-##### 6.2.2 Usability-Tests
+#### 6.2.2 Usability-Tests
 
 Tests, um die Benutzerfreundlichkeit und Effizienz zu bewerten.
 
@@ -143,7 +143,7 @@ Tests, um die Benutzerfreundlichkeit und Effizienz zu bewerten.
 - **Testfall 2**: Ausführen korrekter Aktionen und Überprüfung der Erfolgsmeldungen.
   - **Erwartetes Ergebnis**: Erfolgsmeldungen werden bei korrekten Aktionen angezeigt.
 
-##### 6.2.3 Integrationstests
+#### 6.2.3 Integrationstests
 
 Diese Tests überprüfen das Zusammenspiel der verschiedenen Komponenten des Systems.
 
