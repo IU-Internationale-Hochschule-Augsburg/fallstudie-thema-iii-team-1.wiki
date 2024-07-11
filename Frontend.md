@@ -63,15 +63,18 @@ Das Frontend des Restaurant Reservierungssystems umfasst folgende Aufgabenbereic
 
 **Funktionale Aspekte (Stand 11.07.2024):**
 
-* _**Login und Registrierung:**_ Ermöglicht das Einloggen auf die Website sowie das Erstellen eines neuen Accounts, falls noch nicht vorhanden.
+* _**Login und Registrierung:**_ http://restaurantreservierung.42web.io/Test/Testcode%20HTML/LoginScreen.php / http://restaurantreservierung.42web.io/Test/Testcode%20HTML/mitarbeiterAnlegen.php
+1. Ermöglicht das Einloggen auf die Website sowie das Erstellen eines neuen Accounts, falls noch nicht vorhanden.
 * _**Startseite:**_ http://restaurantreservierung.42web.io/Test/Testcode%20HTML/Startseite.php
 1. Darstellung des Reservierungsformulars, in das Reservierungen eingetragen werden können.
 2. Übersicht über die Tische 1-8, die beim Anklicken die aktuellen Reservierungen anzeigen und diese nach dem ausgewählten Datum anpassen.
-* _**Kalender:**_ Implementierung eines interaktiven Kalenders zur Datumsauswahl und zur Anzeige der Reservierungen am ausgewählten Datum, geordnet nach Tischen für eine bessere Übersicht.
-* _**Reservierungsverwaltung:**_
+* _**Kalender:**_ http://restaurantreservierung.42web.io/Test/Testcode%20HTML/Calendar.php
+1. Implementierung eines interaktiven Kalenders zur Datumsauswahl und zur Anzeige der Reservierungen am ausgewählten Datum, geordnet nach Tischen für eine bessere Übersicht.
+* _**Reservierungsverwaltung:**_ http://restaurantreservierung.42web.io/Test/Testcode%20HTML/Reservations.php
 1. Anzeige aller eingetragenen Reservierungen.
 2. Möglichkeit zur Suche nach bestimmten Reservierungen sowie deren Bearbeitung oder Löschung.
-* _**Einstellungen:**_ Anpassung der Öffnungszeiten des Restaurants, die dann Einfluss auf die auswählbaren Uhrzeiten im Formular auf der Startseite haben.
+* _**Einstellungen:**_ http://restaurantreservierung.42web.io/Test/Testcode%20HTML/Settings.php
+1. Anpassung der Öffnungszeiten des Restaurants, die dann Einfluss auf die auswählbaren Uhrzeiten im Formular auf der Startseite haben.
 
 **4. Verwendete Programmiersprachen im Frontend**
 Für die Entwicklung des Frontends des Restaurant Reservierungssystems werden folgende Programmiersprachen verwendet:
