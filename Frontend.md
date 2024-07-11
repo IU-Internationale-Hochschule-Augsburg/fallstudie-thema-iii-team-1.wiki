@@ -88,7 +88,7 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 
 #### 6. Testanleitung
 
-*** Testdaten-Erstellung**
+**Testdaten-Erstellung**
 
 > Reservierungsdaten: Normalfälle, Doppelbuchungen, Stornierungen, Änderungen
 > Benutzerdaten: Testprofile
@@ -96,7 +96,7 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 
 **Durchführung der Tests**
 
-*** Funktionale Tests**
+**Funktionale Tests**
 
 * Anmeldung und Registrierung
 > Anmeldung mit korrekten/inkorrekten Daten
@@ -108,27 +108,27 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 * Kalenderfunktion
 > Navigieren und Anzeigen von Reservierungen
 
-*** Usability-Tests**
+**Usability-Tests**
 
 * Benutzeroberfläche
 > Übersichtlichkeit, Bedienbarkeit, Designkonsistenz
 * Fehler- und Erfolgsmeldungen
 > Überprüfung der Verständlichkeit und Nützlichkeit
 
-*** Integrationstests**
+**Integrationstests**
 
 * Frontend-Backend-Kommunikation
 > Reservierungsanfragen, Datenabruf
 * Benutzerberechtigungen
 > Anmeldungen mit verschiedenen Rollen, unautorisierte Zugriffsverweigerung
 
-***Ergebnisdokumentation**
+**Ergebnisdokumentation**
 
 > Beschreibung der Testfälle
 > Fehlerberichte mit Screenshots
 > Handlungsempfehlungen
 
-*** Korrekturmaßnahmen und Retests**
+**Korrekturmaßnahmen und Retests**
 
 > Testen der Fehlerbehebungen
 > Ergebnisweitergabe ans Team
