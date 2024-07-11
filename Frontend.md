@@ -88,9 +88,6 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 
 #### 6. Testanleitung
 
-![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/c4e2e33b-91be-4047-b59e-eed8d67983af)
-![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/23e99baa-c070-4cb6-8cf7-313e5c33b3c3)
-![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/7464f4e8-68f0-48ab-85c8-bfa4d2298736)
-![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/36a9dbd4-bb2c-4007-967d-aac81fb8c8f2)
+[Testanleitung_Restarant.pdf](https://github.com/user-attachments/files/16174579/Testanleitung_Restarant.pdf)
 
 https://iubhfs.sharepoint.com/:w:/s/FallstudieSoftwareEngineering-ThemaIII-Team2-Frontend/EQomv2ljrIpFqBEIhYWnVvQB4QtRz8HXaYp_AA1sF-MaiA?e=eclei6
