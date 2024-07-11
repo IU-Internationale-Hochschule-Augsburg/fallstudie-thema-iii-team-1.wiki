@@ -88,6 +88,51 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 
 #### 6. Testanleitung
 
+*** Testdaten-Erstellung**
+
+> Reservierungsdaten: Normalfälle, Doppelbuchungen, Stornierungen, Änderungen
+> Benutzerdaten: Testprofile
+> Öffnungszeiten: Normale Zeiten
+
+**Durchführung der Tests**
+
+*** Funktionale Tests**
+
+* Anmeldung und Registrierung
+> Anmeldung mit korrekten/inkorrekten Daten
+> Registrierung mit validen/invaliden Daten
+* Reservierungserstellung
+> Gültige/ungültige Daten
+* Reservierungsverwaltung
+> Bearbeiten/Löschen
+* Kalenderfunktion
+> Navigieren und Anzeigen von Reservierungen
+
+*** Usability-Tests**
+
+* Benutzeroberfläche
+> Übersichtlichkeit, Bedienbarkeit, Designkonsistenz
+* Fehler- und Erfolgsmeldungen
+> Überprüfung der Verständlichkeit und Nützlichkeit
+
+*** Integrationstests**
+
+* Frontend-Backend-Kommunikation
+> Reservierungsanfragen, Datenabruf
+* Benutzerberechtigungen
+> Anmeldungen mit verschiedenen Rollen, unautorisierte Zugriffsverweigerung
+
+***Ergebnisdokumentation**
+
+> Beschreibung der Testfälle
+> Fehlerberichte mit Screenshots
+> Handlungsempfehlungen
+
+*** Korrekturmaßnahmen und Retests**
+
+> Testen der Fehlerbehebungen
+> Ergebnisweitergabe ans Team
+
 [Testanleitung_Restarant.pdf](https://github.com/user-attachments/files/16174579/Testanleitung_Restarant.pdf)
 
 https://iubhfs.sharepoint.com/:w:/s/FallstudieSoftwareEngineering-ThemaIII-Team2-Frontend/EQomv2ljrIpFqBEIhYWnVvQB4QtRz8HXaYp_AA1sF-MaiA?e=eclei6
