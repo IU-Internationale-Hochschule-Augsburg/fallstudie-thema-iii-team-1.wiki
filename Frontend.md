@@ -134,5 +134,3 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 1. Ergebnisweitergabe ans Team
 
 [Testanleitung_Restarant.pdf](https://github.com/user-attachments/files/16174579/Testanleitung_Restarant.pdf)
-
-https://iubhfs.sharepoint.com/:w:/s/FallstudieSoftwareEngineering-ThemaIII-Team2-Frontend/EQomv2ljrIpFqBEIhYWnVvQB4QtRz8HXaYp_AA1sF-MaiA?e=eclei6
