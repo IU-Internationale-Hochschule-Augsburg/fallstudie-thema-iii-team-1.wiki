@@ -34,11 +34,9 @@ Die Definition of Done (DoD) beschreibt die Kriterien, die erfüllt sein müssen
 * Die Benutzeroberfläche wurde hinsichtlich Übersichtlichkeit, intuitiver Bedienung und Designkonsistenz bewertet.
 * Fehler- und Erfolgsmeldungen sind verständlich und hilfreich.
 
-### **7. Performance :**
+### **7. Performance:**
 
 * Die Leistung der Anwendung wurde überprüft und entspricht den definierten Leistungsstandards.
-
-### **8. Abschluss:**
 * Alle funktionalen Tests im Frontend wurden durchgeführt.
 
 ## Doku
