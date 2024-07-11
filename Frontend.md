@@ -61,7 +61,7 @@ Das Frontend des Restaurant Reservierungssystems umfasst folgende Aufgabenbereic
 * Interaktive Elemente: Erstellung von Formularen, Navigationselementen und Tabellen zur Anzeige von Reservierungen und Tischen.
 * Integration mit Backend: Kommunikation mit dem Backend, um Daten aus der Datenbank abzurufen und anzuzeigen. Implementierung der Logik.
 
-**Funktionale Aspekte:**
+**Funktionale Aspekte (Stand 11.07.2024):**
 
 * Login und Registrierung: Gestaltung der Anmeldeseite und Implementierung der Authentifizierungsfunktionen.
 * Startseite: Darstellung des Reservierungsformulars und der Übersicht über verfügbare Tische und deren Reservierungen.
