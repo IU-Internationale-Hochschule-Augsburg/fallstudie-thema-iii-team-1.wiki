@@ -65,12 +65,12 @@ Das Frontend des Restaurant Reservierungssystems umfasst folgende Aufgabenbereic
 
 * Login und Registrierung: Ermöglicht das Einloggen auf die Website sowie das Erstellen eines neuen Accounts, falls noch nicht vorhanden.
 * Startseite: 
--Darstellung des Reservierungsformulars, in das Reservierungen eingetragen werden können.
--Übersicht über die Tische 1-8, die beim Anklicken die aktuellen Reservierungen anzeigen und diese nach dem ausgewählten Datum anpassen.
+1. Darstellung des Reservierungsformulars, in das Reservierungen eingetragen werden können.
+2. Übersicht über die Tische 1-8, die beim Anklicken die aktuellen Reservierungen anzeigen und diese nach dem ausgewählten Datum anpassen.
 * Kalender: Implementierung eines interaktiven Kalenders zur Datumsauswahl und zur Anzeige der Reservierungen am ausgewählten Datum, geordnet nach Tischen für eine bessere Übersicht.
 * Reservierungsverwaltung:
--Anzeige aller eingetragenen Reservierungen.
--Möglichkeit zur Suche nach bestimmten Reservierungen sowie deren Bearbeitung oder Löschung.
+1. Anzeige aller eingetragenen Reservierungen.
+2. Möglichkeit zur Suche nach bestimmten Reservierungen sowie deren Bearbeitung oder Löschung.
 * Einstellungen: Anpassung der Öffnungszeiten des Restaurants, die dann Einfluss auf die auswählbaren Uhrzeiten im Formular auf der Startseite haben.
 
 **4. Verwendete Technologien im Frontend**
