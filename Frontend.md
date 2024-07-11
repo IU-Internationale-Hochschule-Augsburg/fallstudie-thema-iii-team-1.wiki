@@ -87,3 +87,9 @@ Für die Entwicklung des Frontends des Restaurant Reservierungssystems werden fo
 Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wartbarkeit zu verbessern.
 
 #### 6. Testanleitung
+
+![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/0a90972f-c84e-4e32-8322-7783d80786fd)
+![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/3c07ea5e-78ab-4e07-92eb-b5a7fa61c2ff)
+
+
+https://iubhfs.sharepoint.com/:w:/s/FallstudieSoftwareEngineering-ThemaIII-Team2-Frontend/EQomv2ljrIpFqBEIhYWnVvQB4QtRz8HXaYp_AA1sF-MaiA?e=eclei6
