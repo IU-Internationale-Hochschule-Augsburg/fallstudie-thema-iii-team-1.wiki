@@ -64,7 +64,7 @@ Das Frontend des Restaurant Reservierungssystems umfasst folgende Aufgabenbereic
 **Funktionale Aspekte (Stand 11.07.2024):**
 
 * _**Login und Registrierung:**_ Ermöglicht das Einloggen auf die Website sowie das Erstellen eines neuen Accounts, falls noch nicht vorhanden.
-* _**Startseite:**_ 
+* _**Startseite:**_ http://restaurantreservierung.42web.io/Test/Testcode%20HTML/Startseite.php
 1. Darstellung des Reservierungsformulars, in das Reservierungen eingetragen werden können.
 2. Übersicht über die Tische 1-8, die beim Anklicken die aktuellen Reservierungen anzeigen und diese nach dem ausgewählten Datum anpassen.
 * _**Kalender:**_ Implementierung eines interaktiven Kalenders zur Datumsauswahl und zur Anzeige der Reservierungen am ausgewählten Datum, geordnet nach Tischen für eine bessere Übersicht.
