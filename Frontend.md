@@ -90,48 +90,48 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 
 **Testdaten-Erstellung**
 
-> Reservierungsdaten: Normalfälle, Doppelbuchungen, Stornierungen, Änderungen
-> Benutzerdaten: Testprofile
-> Öffnungszeiten: Normale Zeiten
+1. Reservierungsdaten: Normalfälle, Doppelbuchungen, Stornierungen, Änderungen
+2. Benutzerdaten: Testprofile
+3. Öffnungszeiten: Normale Zeiten
 
 **Durchführung der Tests**
 
 **Funktionale Tests**
 
 * Anmeldung und Registrierung
-> Anmeldung mit korrekten/inkorrekten Daten
-> Registrierung mit validen/invaliden Daten
+1. Anmeldung mit korrekten/inkorrekten Daten
+2. Registrierung mit validen/invaliden Daten
 * Reservierungserstellung
-> Gültige/ungültige Daten
+1. Gültige/ungültige Daten
 * Reservierungsverwaltung
-> Bearbeiten/Löschen
+1. Bearbeiten/Löschen
 * Kalenderfunktion
-> Navigieren und Anzeigen von Reservierungen
+1. Navigieren und Anzeigen von Reservierungen
 
 **Usability-Tests**
 
 * Benutzeroberfläche
-> Übersichtlichkeit, Bedienbarkeit, Designkonsistenz
+1. Übersichtlichkeit, Bedienbarkeit, Designkonsistenz
 * Fehler- und Erfolgsmeldungen
-> Überprüfung der Verständlichkeit und Nützlichkeit
+1. Überprüfung der Verständlichkeit und Nützlichkeit
 
 **Integrationstests**
 
 * Frontend-Backend-Kommunikation
-> Reservierungsanfragen, Datenabruf
+1. Reservierungsanfragen, Datenabruf
 * Benutzerberechtigungen
-> Anmeldungen mit verschiedenen Rollen, unautorisierte Zugriffsverweigerung
+1. Anmeldungen mit verschiedenen Rollen, unautorisierte Zugriffsverweigerung
 
 **Ergebnisdokumentation**
 
-> Beschreibung der Testfälle
-> Fehlerberichte mit Screenshots
-> Handlungsempfehlungen
+1. Beschreibung der Testfälle
+1. Fehlerberichte mit Screenshots
+1. Handlungsempfehlungen
 
 **Korrekturmaßnahmen und Retests**
 
-> Testen der Fehlerbehebungen
-> Ergebnisweitergabe ans Team
+1. Testen der Fehlerbehebungen
+1. Ergebnisweitergabe ans Team
 
 [Testanleitung_Restarant.pdf](https://github.com/user-attachments/files/16174579/Testanleitung_Restarant.pdf)
 
