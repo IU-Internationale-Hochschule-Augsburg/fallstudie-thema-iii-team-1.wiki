@@ -88,7 +88,7 @@ Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wa
 
 #### 6. Testanleitung
 
-**Testdaten-Erstellung**
+**Testfall-Erstellung**
 
 1. Reservierungsdaten: Normalfälle, Doppelbuchungen, Stornierungen, Änderungen
 2. Benutzerdaten: Testprofile
