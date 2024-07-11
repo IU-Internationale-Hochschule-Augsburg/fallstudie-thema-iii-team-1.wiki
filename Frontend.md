@@ -8,36 +8,38 @@ Die Definition of Done (DoD) beschreibt die Kriterien, die erfüllt sein müssen
 * Die Funktionen und Features entsprechen den Spezifikationen und Anforderungen, die in den User Stories definiert sind.
 * Die Benutzeroberfläche ist intuitiv und erfüllt die Designrichtlinien des Systems.
 
-### **2. Unit Testing und Testabdeckung:**
+### **2. Manuelle Tests und Testabdeckung:**
 
-* Für neue Funktionen und Änderungen wurden Unit Tests geschrieben.
-* Die Unit Tests sind erfolgreich durchgelaufen und decken alle kritischen Pfade und Randfälle ab.
-* Die Testabdeckung liegt bei mindestens 80% für den Code.
+* Für neue Funktionen und Änderungen wurden manuelle Tests durchgeführt.
+* Die Testdaten umfassen verschiedene Reservierungsfälle, Benutzerrollen und Öffnungszeiten.
 
 ### **3. Code Review:**
 
 * Der Code wurde von mindestens einem anderen Entwickler durchgesehen und genehmigt.
-* Feedback aus dem Code Review wurde berücksichtigt und erforderliche Änderungen wurden vorgenommen.
 
 ### **4. Integrationstests:**
 
 * Die Integration der neuen Funktionen und Änderungen mit dem bestehenden System wurde erfolgreich getestet.
 * Alle Schnittstellen und Interaktionen zwischen Frontend und Backend funktionieren wie erwartet.
+* Die Frontend-Backend-Kommunikation wurde geprüft, einschließlich der erfolgreichen Speicherung und Anzeige von Reservierungsdaten.
 
 ### **5. Dokumentation:**
 
-* Die Entwicklerdokumentation wurde aktualisiert, einschließlich der Code-Kommentare, Readme-Dateien und technischen Spezifikationen.
 * Alle relevanten Änderungen und neuen Funktionen sind in der Dokumentation dokumentiert und erklärt.
+* Testanleitung wurde erstellt und hochgeladen.
+* Entwicklerdokumentation wurde erstellt und hochgeladen.
 
-### **6. Performance und Skalierbarkeit:**
+### **6. Usability und Benutzerfreundlichkeit:**
+
+* Die Benutzeroberfläche wurde hinsichtlich Übersichtlichkeit, intuitiver Bedienung und Designkonsistenz bewertet.
+* Fehler- und Erfolgsmeldungen sind verständlich und hilfreich.
+
+### **7. Performance :**
 
 * Die Leistung der Anwendung wurde überprüft und entspricht den definierten Leistungsstandards.
-* Die Anwendung ist skalierbar und kann bei Bedarf zusätzliche Lasten bewältigen.
 
-### **7. Security:**
-
-* Sicherheitsüberprüfungen wurden durchgeführt und alle Sicherheitslücken oder potenziellen Risiken wurden behoben.
-* Zugriffskontrollen und Datenschutzrichtlinien werden eingehalten.
+### **8. Abschluss:**
+* Alle funktionalen Tests im Frontend wurden durchgeführt.
 
 ## Doku
 
