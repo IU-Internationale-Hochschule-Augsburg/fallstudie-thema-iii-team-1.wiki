@@ -73,17 +73,14 @@ Das Frontend des Restaurant Reservierungssystems umfasst folgende Aufgabenbereic
 2. Möglichkeit zur Suche nach bestimmten Reservierungen sowie deren Bearbeitung oder Löschung.
 * _**Einstellungen:**_ Anpassung der Öffnungszeiten des Restaurants, die dann Einfluss auf die auswählbaren Uhrzeiten im Formular auf der Startseite haben.
 
-**4. Verwendete Technologien im Frontend**
-Für die Entwicklung des Frontends des Restaurant Reservierungssystems werden folgende Technologien verwendet:
+**4. Verwendete Programmiersprachen im Frontend**
+Für die Entwicklung des Frontends des Restaurant Reservierungssystems werden folgende Programmiersprachen verwendet:
 
 * HTML/CSS: Grundlage für die Struktur und das Styling der Webseiten.
-* JavaScript: Für die Implementierung von interaktiven Funktionen und der Logik im Frontend.
+
+* JavaScript: Für die Implementierung von interaktiven Funktionen und der "Logik" im Frontend.
 
 **5. Code-Dokumentation**
-Der Frontend-Code ist an wichtigen Stellen ausführlich kommentiert, um die Lesbarkeit und Wartbarkeit zu verbessern. Die Kommentare erklären komplexe Funktionalitäten, Designentscheidungen und Interaktionen mit dem Backend.
+Der Frontend-Code ist an wichtigen Stellen kommentiert, um die Lesbarkeit und Wartbarkeit zu verbessern.
 
 **6. Testanleitung (fehlt noch)**
-Eine detaillierte Anleitung zum Testen des Frontends wird bereitgestellt. Sie umfasst die Einrichtung einer Testumgebung, die Nutzung von Mock-Daten und die Durchführung von Tests zur Gewährleistung der Funktionalität und Benutzerfreundlichkeit.
-
-**7. Wartung und Beitrag (fehlt noch)**
-Informationen zur Wartung des Frontends, zur Versionskontrolle sowie zur Beitragserstellung und -verwaltung für Entwickler werden noch hinzugefügt.
