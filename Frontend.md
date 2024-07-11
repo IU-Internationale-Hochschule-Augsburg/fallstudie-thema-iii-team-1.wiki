@@ -49,6 +49,9 @@ Um am Frontend des Restaurant Reservierungssystems zu arbeiten, müssen folgende
 
 * Ein funktionierender Computer mit einem beliebigen Betriebssystem.
 * Zugang zum Webbrowser zur Anmeldung bei Infinity Free (https://www.infinityfree.com/) mit den bereitgestellten Login-Daten.
+
+![image](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-iii-team-1/assets/166111909/fc0ad086-9b4f-4a61-b743-2848975fe8f4)
+
 * Grundlegende Kenntnisse in HTML, CSS und JavaScript.
 
 **3. Architektur und Aufgabenbereiche des Frontends**
