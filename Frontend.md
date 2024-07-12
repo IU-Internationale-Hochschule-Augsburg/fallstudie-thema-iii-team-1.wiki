@@ -1,6 +1,6 @@
 ## Definition of Done
 
-Die Definition of Done (DoD) beschreibt die Kriterien, die erfüllt sein müssen, damit eine Entwicklungsaufgabe als abgeschlossen betrachtet werden kann. Im Kontext des Restaurant Reservierungssystems umfasst die DoD die folgenden Punkte:
+Die Definition of Done (DoD) beschreibt die Kriterien, die erfüllt sein müssen, damit eine Entwicklungsaufgabe als abgeschlossen betrachtet werden kann. 
 
 ### **1. Code und Funktionale Anforderungen:**
 
